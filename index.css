@@ -38,6 +38,15 @@ body {
     padding: 0 20px 30px;
 }
 
+.card-header.grid {
+    grid-gap: 0;
+}
+
+.embed {
+    width: 200px;
+    aspect-ratio: 1/1;
+}
+
 .button {
     display: block;
     color: white;
@@ -53,7 +62,14 @@ body {
 }
 
 .img-responsive {
-    max-width: 100%;
+    width: 200px;
+    height: 200px;
+    display: block;
+}
+
+.img-responsive-b {
+    width: 200px;
+    height: 202.5px;
     display: block;
 }
 .ferris-wheel {
@@ -224,5 +240,13 @@ footer a {
 
   section {
     padding: 30px;
+  }
+  
+  .card-header img {
+    display: none;
+  }
+
+  .embed {
+    aspect-ratio:  16 / 9;
   }
 }
