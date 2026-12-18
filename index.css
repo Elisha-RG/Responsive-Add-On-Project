@@ -22,62 +22,68 @@ body {
 }
 
 .grid-3-columns {
-    grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, 1fr);
 }
 
 .card {
-    background: white;
+  background: white;
 }
 
-.card-body{
-    padding: 30px;
-
+.card-body {
+  padding: 30px;
 }
 
-.card-footer{
-    padding: 0 20px 30px;
+.card-footer {
+  padding: 0 20px 30px;
 }
 
 .card-header.grid {
-    grid-gap: 0;
+  grid-gap: 0;
 }
 
 .embed {
-    width: 200px;
-    aspect-ratio: 1/1;
+  width: 200px;
+  aspect-ratio: 1/1;
 }
 
 .button {
-    display: block;
-    color: white;
-    font-weight: 700;
-    font-size: 14px;
-    line-height: 21px;
-    text-align: center;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    padding: 16px;
-    background-color: #462cb3;
-    text-decoration: none;
+  display: block;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 21px;
+  text-align: center;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 16px;
+  background-color: #462cb3;
+  text-decoration: none;
 }
 
 .img-responsive {
-    width: 200px;
-    height: 200px;
-    display: block;
+  width: 200px;
+  height: 200px;
+  display: block;
 }
 
 .img-responsive-b {
-    width: 200px;
-    height: 202.5px;
-    display: block;
+  width: 200px;
+  height: 202.5px;
+  display: block;
 }
+
+.img-style {
+  margin: 0 auto;
+  aspect-ratio: 21 / 9;
+  width: 100%;
+}
+
 .ferris-wheel {
   max-width: 100%;
 }
 
-.text-center{
-    text-align: center;
+.text-center {
+  text-align: center;
 }
 section {
   max-width: 100%;
@@ -161,19 +167,19 @@ main h3 {
 }
 
 main h4 {
-    font-weight: 700;
-    font-size: 24px;
-    line-height: 1;
-    color: #272044;
-    margin: 0;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1;
+  color: #272044;
+  margin: 0;
 }
 
 main h5 {
-    font-weight: 700;
-    font-size: 13px;
-    line-height: 1;
-    color: #272044;
-    margin: 0;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1;
+  color: #272044;
+  margin: 0;
 }
 
 main p {
@@ -241,12 +247,12 @@ footer a {
   section {
     padding: 30px;
   }
-  
+
   .card-header img {
     display: none;
   }
 
   .embed {
-    aspect-ratio:  16 / 9;
+    aspect-ratio: 16 / 9;
   }
 }
