@@ -73,9 +73,25 @@ body {
 }
 
 .img-style {
-  margin: 0 auto;
-  aspect-ratio: 21 / 9;
-  width: 100%;
+    width: 100px;
+    height: 100px;
+    display: block;
+    padding: 0;
+}
+
+.image-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 0;
+}
+
+.box {
+  background: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
 }
 
 .ferris-wheel {
