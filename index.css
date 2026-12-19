@@ -274,6 +274,15 @@ footer a {
     margin-top: 20px;
   }
 
+  .secondary h2 {
+    font-size: 12px;
+  }
+
+  .secondary h3{
+    font-size: 45px ;
+    text-align: center;
+  }
+
   .card-header img {
     display: none;
   }
@@ -304,5 +313,9 @@ footer a {
   .seattle-description {
     text-align: center;
     
+  }
+
+  footer {
+    text-align: center;
   }
 }
