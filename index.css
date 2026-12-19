@@ -226,7 +226,7 @@ footer ul {
 }
 
 footer li {
-  list-style: none;
+  list-style:circle;
   margin: 0;
   padding: 0;
 }
@@ -269,4 +269,11 @@ footer a {
   .embed {
     aspect-ratio: 16 / 9;
   }
+
+  .image-container {
+    grid-template-columns: 1fr;
+    grid-gap: 32px;
+
+  }
+  
 }
